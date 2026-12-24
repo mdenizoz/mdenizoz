@@ -1,11 +1,10 @@
 <h1 align="center">Hi, I'm Deniz Öz</h1>
 <h3 align="center">Data Platform Engineer from Istanbul, Turkey</h3>
 
-- 🔭 I'm currently building a medallion lakehouse on Azure at **Extra360** with **Databricks, Dagster on AKS and ClickHouse**
-- 🌊 Before that, I built CDC pipelines with **Kafka, Debezium and Iceberg** on AWS, and an observability stack with **OpenTelemetry and Grafana**
-- 💬 Ask me about **Dagster, Spark and Kubernetes**
-- 🐛 Recently reported: [a timezone bug in Dagster's RunsFilter](https://github.com/dagster-io/dagster/issues/34642)
-- 🎓 Mathematical Engineering, Yildiz Technical University
+- I'm currently building a medallion lakehouse on Azure at **Extra360** with **Databricks, Dagster on AKS and ClickHouse**
+- Before that, I built CDC pipelines with **Kafka, Debezium and Iceberg** on AWS, and an observability stack with **OpenTelemetry and Grafana**
+- Recently reported: [a timezone bug in Dagster's RunsFilter](https://github.com/dagster-io/dagster/issues/34642)
+-  Mathematical Engineering, Yildiz Technical University
 
 ### Languages and Tools:
 
