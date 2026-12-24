@@ -3,8 +3,11 @@
 
 - I'm currently building a medallion lakehouse on Azure at **Extra360** with **Databricks, Dagster on AKS and ClickHouse**
 - Before that, I built CDC pipelines with **Kafka, Debezium and Iceberg** on AWS, and an observability stack with **OpenTelemetry and Grafana**
-- Recently reported: [a timezone bug in Dagster's RunsFilter](https://github.com/dagster-io/dagster/issues/34642)
--  Mathematical Engineering, Yildiz Technical University
+- Mathematical Engineering, Yildiz Technical University
+
+### Latest writing:
+
+- [The timezone Dagster dropped](https://medium.com/@ozmervedeniz/the-timezone-dagster-dropped-d5e6d1cea45a): how a run at 00:21 in Istanbul went missing from a "today's runs" check, and the [issue](https://github.com/dagster-io/dagster/issues/34642) I opened for it
 
 ### Languages and Tools:
 
