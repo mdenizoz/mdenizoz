@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Deniz Öz</h1>
+<h1 align="center">Hi, I'm Deniz Öz</h1>
 <h3 align="center">Data Platform Engineer from Istanbul, Turkey</h3>
 
 - 🔭 I'm currently building a medallion lakehouse on Azure at **Extra360** with **Databricks, Dagster on AKS and ClickHouse**
