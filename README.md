@@ -7,12 +7,6 @@
 - 🐛 Recently reported: [a timezone bug in Dagster's RunsFilter](https://github.com/dagster-io/dagster/issues/34642)
 - 🎓 Mathematical Engineering, Yildiz Technical University
 
-### Connect with me:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/mdenizoz/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40"></a>
-</p>
-
 ### Languages and Tools:
 
 <p align="left">
